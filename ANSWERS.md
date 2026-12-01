@@ -1,8 +1,8 @@
 # Midterm 2: answers
 
-GitHub username:
-Session code:
-Fingerprint:
+GitHub username:baltabaysauyrzhan
+Session code:FALCON-33
+Fingerprint:97ccba22
 
 > Fill in the three lines above from `my_data/DATA.md`. Do not rename headings or table columns: a script reads the numbers.
 > Write only in the empty cells and lines. Rates as 0.85 or 85 %. Numbers without thousands separators, with a
@@ -18,8 +18,8 @@ Fingerprint:
 
 | design | uncached input tokens | cached tokens | output tokens | cost of one invoice | cost per night | cost per year |
 |---|---|---|---|---|---|---|
-| agent | | | | | | |
-| workflow | | | | | | |
+| agent |3287 |19656 |1400 |0.01470312 |12.497652 |4561.64298 |
+| workflow |2124|4074 |700 |0.00723768 |6.152028 |2245.49022 |
 
 ### 1c. Success on the test invoices
 
