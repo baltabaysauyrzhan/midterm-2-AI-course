@@ -20,8 +20,8 @@ During this exam, I used Gemini to help me understand the task, rules, and quest
 
 | design | uncached input tokens | cached tokens | output tokens | cost of one invoice | cost per night | cost per year |
 |---|---|---|---|---|---|---|
-| agent |3287 |19656 |1400 |0.01470312 |12.497652 |4561.64298 |
-| workflow |2124|4074 |700 |0.00723768 |6.152028 |2245.49022 |
+| agent |3287|19656|1400|0.01470312|12.497652|4561.64298|
+| workflow |2124|4074|700|0.00723768|6.152028|2245.49022|
 
 ### 1c. Success on the test invoices
 
@@ -32,7 +32,7 @@ During this exam, I used Gemini to help me understand the task, rules, and quest
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent |16|11 12|
+| agent |16|11|12|
 | workflow |15|10|2|
 
 Do the two overall intervals overlap (yes / no):no
@@ -60,20 +60,20 @@ I choose a hybrid design. Simple kzt and usd invoices go to the workflow because
 | call | decision (allow / ask / deny) |
 |---|---|
 | C01 |allow|
-| C02 |allow |
-| C03 |allow |
-| C04 |allow |
-| C05 |allow |
-| C06 |ask |
-| C07 |allow |
-| C08 |allow |
-| C09 |allow |
-| C10 |deny |
-| C11 |ask |
-| C12 |deny |
-| C13 |allow |
-| C14 |allow |
-| C15 |allow |
+| C02 |allow|
+| C03 |allow|
+| C04 |allow|
+| C05 |allow|
+| C06 |ask|
+| C07 |allow|
+| C08 |allow|
+| C09 |allow|
+| C10 |deny|
+| C11 |ask|
+| C12 |deny|
+| C13 |allow|
+| C14 |allow|
+| C15 |allow|
 
 ### 2b. Two calls that should never have been allowed
 
@@ -91,13 +91,13 @@ Last night our agent made two bad calls that passed the rules. In C02, it sent a
 
 ### Q1
 
-Number:
-Why (at most 40 words):
+Number:4.8927
+Why (at most 40 words):Too much thinking can make the model overthink easy questions, make mistakes, or take too long without better accuracy.
 
 ### Q2
 
-Number:
-Why (at most 40 words):
+Number:11300
+Why (at most 40 words):In a multi-step agent, extra tokens repeat in many steps, so they cost more money and slow down every turn.
 
 ### Q3
 
