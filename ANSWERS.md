@@ -92,24 +92,29 @@ Last night our agent made two bad calls that passed the rules. In C02, it sent a
 ### Q1
 
 Number:4.8927
-Why (at most 40 words):Too much thinking can make the model overthink easy questions, make mistakes, or take too long without better accuracy.
+Why (at most 40 words):
+Too much thinking can make the model overthink easy questions, make mistakes, or take too long without better accuracy.
 
 ### Q2
 
 Number:11300
-Why (at most 40 words):In a multi-step agent, extra tokens repeat in many steps, so they cost more money and slow down every turn.
+Why (at most 40 words):
+In a multi-step agent, extra tokens repeat in many steps, so they cost more money and slow down every turn.
 
 ### Q3
 
-Number:
+Number:1276.075
 Why (at most 40 words):
+With gamma = 0, the agent only wants fast points now and ignores later fines, mistakes, and business damage.
 
 ### Q4
 
-Number:
+Number:-164000
 Why (at most 40 words):
+Reward net profit minus error cost; the agent can still game it by picking easy invoices and skipping hard ones.
 
 ### Q5
 
-Number:
+Number:235200
 Why (at most 40 words):
+A function approximator helps on unseen states instead of leaving empty cells, but it can make estimation errors and become unstable.
